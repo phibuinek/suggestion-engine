@@ -1,0 +1,76 @@
+[
+  {
+    "tag": "buon",
+    "text": "Xem phim hài",
+    "reason": "Giúp cải thiện tâm trạng"
+  },
+  { "tag": "buon", "text": "Nghe nhạc chill", "reason": "Thư giãn tinh thần" },
+  { "tag": "co_don", "text": "Gọi bạn bè", "reason": "Kết nối giúp đỡ cô đơn" },
+  {
+    "tag": "co_don",
+    "text": "Tham gia cộng đồng online",
+    "reason": "Tìm sự kết nối"
+  },
+  { "tag": "stress", "text": "Thiền 10 phút", "reason": "Giảm căng thẳng" },
+  { "tag": "stress", "text": "Đi bộ ngoài trời", "reason": "Giải tỏa áp lực" },
+  {
+    "tag": "lo_lang",
+    "text": "Viết ra suy nghĩ",
+    "reason": "Giúp làm rõ vấn đề"
+  },
+  {
+    "tag": "chan_nan",
+    "text": "Nghỉ ngơi ngắn",
+    "reason": "Reset lại năng lượng"
+  },
+  {
+    "tag": "tuc_gian",
+    "text": "Tập thể dục",
+    "reason": "Giải phóng năng lượng tiêu cực"
+  },
+
+  { "tag": "met", "text": "Ngủ một giấc", "reason": "Phục hồi năng lượng" },
+  { "tag": "met", "text": "Uống nước", "reason": "Cải thiện thể trạng" },
+  {
+    "tag": "nang_luong",
+    "text": "Tập gym",
+    "reason": "Tận dụng năng lượng cao"
+  },
+  { "tag": "buon_ngu", "text": "Nghe nhạc nhẹ", "reason": "Dễ ngủ hơn" },
+  {
+    "tag": "tap_trung",
+    "text": "Pomodoro 25 phút",
+    "reason": "Tăng hiệu suất"
+  },
+  {
+    "tag": "mat_dong_luc",
+    "text": "Xem video truyền động lực",
+    "reason": "Lấy lại tinh thần"
+  },
+
+  { "tag": "mua", "text": "Xem phim", "reason": "Phù hợp ở nhà" },
+  { "tag": "mua", "text": "Đọc sách", "reason": "Không gian yên tĩnh" },
+  { "tag": "nang", "text": "Đi dạo", "reason": "Tận hưởng thời tiết" },
+  { "tag": "toi", "text": "Xem phim", "reason": "Thư giãn buổi tối" },
+  { "tag": "sang", "text": "Tập thể dục", "reason": "Khởi động ngày mới" },
+
+  { "tag": "ranh", "text": "Chơi game", "reason": "Giải trí nhanh" },
+  { "tag": "ranh", "text": "Xem Youtube", "reason": "Giết thời gian" },
+  { "tag": "ban", "text": "Lập todo list", "reason": "Tăng hiệu quả" },
+  { "tag": "cuoi_tuan", "text": "Đi chơi", "reason": "Tận hưởng cuối tuần" },
+
+  { "tag": "hoc", "text": "Học kỹ năng mới", "reason": "Phát triển bản thân" },
+  { "tag": "lam_viec", "text": "Deep work", "reason": "Tập trung cao độ" },
+  { "tag": "giai_tri", "text": "Xem phim", "reason": "Thư giãn" },
+  { "tag": "thu_gian", "text": "Nghe nhạc", "reason": "Relax" },
+  {
+    "tag": "tu_phat_trien",
+    "text": "Đọc sách self-help",
+    "reason": "Cải thiện bản thân"
+  },
+
+  { "tag": "mot_minh", "text": "Viết nhật ký", "reason": "Hiểu bản thân hơn" },
+  { "tag": "ban_be", "text": "Đi cafe", "reason": "Tăng kết nối" },
+  { "tag": "gia_dinh", "text": "Ăn cơm cùng gia đình", "reason": "Gắn kết" },
+  { "tag": "hen_ho", "text": "Đi xem phim", "reason": "Tăng tình cảm" }
+]
