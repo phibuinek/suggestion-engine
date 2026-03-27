@@ -1,27 +1,25 @@
-function scoreSuggestions(suggestions, tagWeights, history) {
-  return suggestions.map((s) => {
-    let score = 0;
+function scoreSuggestions(tags, suggestions, user) {
+  const { getUserPreferences } = require("./storage");
 
-    // tag matching có weight
-    if (tagWeights[s.tag]) {
-      score += tagWeights[s.tag] * 15;
-    }
+  const prefs = getUserPreferences(user.history || []);
+  const last = user.lastSuggestions || [];
 
-    // personalization (có decay)
-    if (history[s.text]) {
-      score += history[s.text] * 1.5;
-    }
+  return suggestions
+    .map((s) => {
+      const match = tags.find((t) => t.tag === s.tag);
 
-    // diversity boost
-    if (!history[s.text]) {
-      score += 5;
-    }
+      const base = match ? match.weight : 0;
+      const bonus = prefs[s.tag] || 0;
 
-    // randomness nhỏ
-    score += Math.random() * 0.5;
+      const noise = Math.random() * 2; // random đúng cách
+      const penalty = last.includes(s.text) ? -3 : 0;
 
-    return { ...s, score };
-  });
+      return {
+        ...s,
+        score: base + bonus + noise + penalty,
+      };
+    })
+    .sort((a, b) => b.score - a.score);
 }
 
 module.exports = { scoreSuggestions };

@@ -1,0 +1,169 @@
+[
+  {
+    "tag": "buon",
+    "keywords": [
+      "buon",
+      "sad",
+      "that vong",
+      "chan truong",
+      "tam trang xau",
+      "khong vui"
+    ],
+    "weight": 4
+  },
+  {
+    "tag": "co_don",
+    "keywords": ["co don", "lonely", "mot minh", "khong ai ben canh", "le loi"],
+    "weight": 4
+  },
+  {
+    "tag": "stress",
+    "keywords": ["stress", "cang thang", "ap luc", "met moi tinh than"],
+    "weight": 5
+  },
+  {
+    "tag": "lo_lang",
+    "keywords": ["lo lang", "worried", "anxiety", "suy nghi nhieu", "so hai"],
+    "weight": 4
+  },
+  {
+    "tag": "chan_nan",
+    "keywords": [
+      "chan nan",
+      "mat dong luc",
+      "het dong luc",
+      "bo cuoc",
+      "khong muon lam gi"
+    ],
+    "weight": 5
+  },
+  {
+    "tag": "tuc_gian",
+    "keywords": ["tuc gian", "angry", "buc minh", "kho chiu", "noi gian"],
+    "weight": 5
+  },
+
+  {
+    "tag": "met",
+    "keywords": ["met", "kiet suc", "u oai", "khong con suc", "qua tai"],
+    "weight": 4
+  },
+  {
+    "tag": "buon_ngu",
+    "keywords": ["buon ngu", "sleepy", "thieu ngu", "muon ngu"],
+    "weight": 3
+  },
+
+  {
+    "tag": "nang_luong",
+    "keywords": [
+      "tràn day nang luong",
+      "energy cao",
+      "hưng phấn",
+      "day suc song"
+    ],
+    "weight": 2
+  },
+
+  {
+    "tag": "tap_trung",
+    "keywords": ["tap trung", "focus", "can lam viec", "can hoc"],
+    "weight": 3
+  },
+  {
+    "tag": "mat_dong_luc",
+    "keywords": [
+      "mat dong luc",
+      "khong co dong luc",
+      "luoi",
+      "khong muon co gang"
+    ],
+    "weight": 5
+  },
+
+  {
+    "tag": "ranh",
+    "keywords": ["ranh", "free", "khong co gi lam", "du thoi gian"],
+    "weight": 2
+  },
+  {
+    "tag": "ban",
+    "keywords": ["ban", "rat ban", "nhieu viec", "deadline", "gap"],
+    "weight": 3
+  },
+
+  {
+    "tag": "hoc",
+    "keywords": ["hoc", "study", "on bai", "hoc bai"],
+    "weight": 2
+  },
+  {
+    "tag": "lam_viec",
+    "keywords": ["lam viec", "work", "job", "cong viec"],
+    "weight": 3
+  },
+
+  {
+    "tag": "giai_tri",
+    "keywords": ["giai tri", "relax", "choi", "xem phim", "thu gian"],
+    "weight": 2
+  },
+  {
+    "tag": "thu_gian",
+    "keywords": ["thu gian", "nghi ngoi", "relax nhe", "chill"],
+    "weight": 2
+  },
+  {
+    "tag": "tu_phat_trien",
+    "keywords": ["phat trien ban than", "self help", "hoc ky nang moi"],
+    "weight": 2
+  },
+
+  {
+    "tag": "mot_minh",
+    "keywords": ["mot minh", "o mot minh"],
+    "weight": 2
+  },
+  {
+    "tag": "ban_be",
+    "keywords": ["ban be", "di voi ban", "hen ban"],
+    "weight": 2
+  },
+  {
+    "tag": "gia_dinh",
+    "keywords": ["gia dinh", "o nha", "voi gia dinh"],
+    "weight": 2
+  },
+  {
+    "tag": "hen_ho",
+    "keywords": ["hen ho", "dating", "di choi voi nguoi yeu"],
+    "weight": 2
+  },
+
+  {
+    "tag": "mua",
+    "keywords": ["mua", "troi mua"],
+    "weight": 1
+  },
+  {
+    "tag": "nang",
+    "keywords": ["nang", "troi dep", "thoi tiet dep"],
+    "weight": 1
+  },
+
+  {
+    "tag": "sang",
+    "keywords": ["buoi sang", "sang som"],
+    "weight": 1
+  },
+  {
+    "tag": "toi",
+    "keywords": ["buoi toi", "toi nay"],
+    "weight": 1
+  },
+  {
+    "tag": "cuoi_tuan",
+    "keywords": ["cuoi tuan", "weekend"],
+    "weight": 1
+  }
+]

@@ -1,0 +1,178 @@
+{
+  "buon": [
+    "buon",
+    "sad",
+    "that vong",
+    "chan doi",
+    "down",
+    "toang",
+    "tut mood",
+    "khong vui",
+    "tam trang xau",
+    "te"
+  ],
+
+  "co_don": [
+    "co don",
+    "lonely",
+    "mot minh",
+    "le loi",
+    "khong ai ben canh",
+    "lac loi",
+    "co doc"
+  ],
+
+  "stress": [
+    "stress",
+    "cang thang",
+    "ap luc",
+    "met moi tinh than",
+    "burnout",
+    "qua tai",
+    "ngop",
+    "bi de nen",
+    "overload"
+  ],
+
+  "lo_lang": [
+    "lo lang",
+    "worried",
+    "anxiety",
+    "suy nghi nhieu",
+    "so hai",
+    "bat an",
+    "lo so",
+    "hoang mang"
+  ],
+
+  "chan_nan": [
+    "chan nan",
+    "mat dong luc",
+    "het dong luc",
+    "bo cuoc",
+    "khong muon lam gi",
+    "nan",
+    "nan qua",
+    "vo nghia"
+  ],
+
+  "tuc_gian": [
+    "tuc gian",
+    "angry",
+    "buc minh",
+    "kho chiu",
+    "noi gian",
+    "cay",
+    "uc che",
+    "dien tiet"
+  ],
+
+  "met": [
+    "met",
+    "kiet suc",
+    "u oai",
+    "khong con suc",
+    "qua tai",
+    "duoi",
+    "het pin",
+    "lui"
+  ],
+
+  "buon_ngu": [
+    "buon ngu",
+    "sleepy",
+    "thieu ngu",
+    "muon ngu",
+    "gap ngu",
+    "lim dim"
+  ],
+
+  "nang_luong": [
+    "tràn day nang luong",
+    "energy cao",
+    "hung phan",
+    "day suc song",
+    "sung",
+    "full pin",
+    "nhieu nang luong"
+  ],
+
+  "tap_trung": [
+    "tap trung",
+    "focus",
+    "can lam viec",
+    "can hoc",
+    "concentrate",
+    "chu y cao"
+  ],
+
+  "mat_dong_luc": [
+    "mat dong luc",
+    "khong co dong luc",
+    "luoi",
+    "khong muon co gang",
+    "chan lam",
+    "nan chi"
+  ],
+
+  "ranh": [
+    "ranh",
+    "free",
+    "khong co gi lam",
+    "du thoi gian",
+    "roi",
+    "nhan roi"
+  ],
+
+  "ban": [
+    "ban",
+    "rat ban",
+    "nhieu viec",
+    "deadline",
+    "gap",
+    "ban roi",
+    "ngap viec"
+  ],
+
+  "hoc": ["hoc", "study", "on bai", "hoc bai", "learn", "hoc hanh"],
+
+  "lam_viec": ["lam viec", "work", "job", "cong viec", "di lam"],
+
+  "giai_tri": [
+    "giai tri",
+    "relax",
+    "choi",
+    "xem phim",
+    "thu gian",
+    "giai tri nhe",
+    "entertain"
+  ],
+
+  "thu_gian": ["thu gian", "nghi ngoi", "relax nhe", "chill", "ngoi nghi"],
+
+  "tu_phat_trien": [
+    "phat trien ban than",
+    "self help",
+    "hoc ky nang moi",
+    "tu hoc",
+    "phat trien"
+  ],
+
+  "mot_minh": ["mot minh", "o mot minh", "solo"],
+
+  "ban_be": ["ban be", "di voi ban", "hen ban", "di voi ban be"],
+
+  "gia_dinh": ["gia dinh", "o nha", "voi gia dinh"],
+
+  "hen_ho": ["hen ho", "dating", "di choi voi nguoi yeu", "di choi cap doi"],
+
+  "mua": ["mua", "troi mua", "mua roi", "dang mua"],
+
+  "nang": ["nang", "troi dep", "thoi tiet dep", "co nang"],
+
+  "sang": ["buoi sang", "sang som", "sang nay"],
+
+  "toi": ["buoi toi", "toi nay", "toi roi"],
+
+  "cuoi_tuan": ["cuoi tuan", "weekend", "thu 7 chu nhat"]
+}
